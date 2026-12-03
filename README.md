@@ -451,6 +451,7 @@ Daily leetcode journey
 | [0572-subtree-of-another-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -476,6 +477,7 @@ Daily leetcode journey
 | [0572-subtree-of-another-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
@@ -501,6 +503,7 @@ Daily leetcode journey
 | [0543-diameter-of-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -516,6 +519,7 @@ Daily leetcode journey
 | [0463-island-perimeter](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
+| [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sliding Window
