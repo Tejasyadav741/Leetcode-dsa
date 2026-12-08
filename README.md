@@ -70,6 +70,7 @@ Daily leetcode journey
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2256-minimum-average-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -582,6 +583,7 @@ Daily leetcode journey
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2256-minimum-average-difference/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
