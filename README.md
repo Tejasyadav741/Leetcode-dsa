@@ -70,6 +70,7 @@ Daily leetcode journey
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -503,6 +504,7 @@ Daily leetcode journey
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -547,6 +549,7 @@ Daily leetcode journey
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -643,6 +646,7 @@ Daily leetcode journey
 | [0463-island-perimeter](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0463-island-perimeter/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0661-image-smoother](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0661-image-smoother/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
