@@ -476,6 +476,7 @@ Daily leetcode journey
 | [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -503,6 +504,7 @@ Daily leetcode journey
 | [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
@@ -531,6 +533,7 @@ Daily leetcode journey
 | [0617-merge-two-binary-trees](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
