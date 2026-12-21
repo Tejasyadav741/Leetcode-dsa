@@ -67,6 +67,7 @@ Daily leetcode journey
 | [0645-set-mismatch](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0645-set-mismatch/) | Easy |
 | [0661-image-smoother](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0661-image-smoother/) | Easy |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
+| [0682-baseball-game](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0682-baseball-game/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
@@ -339,6 +340,7 @@ Daily leetcode journey
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0682-baseball-game](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0682-baseball-game/) | Easy |
 | [0856-score-of-parentheses](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -411,6 +413,7 @@ Daily leetcode journey
 | [0495-teemo-attacking](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0495-teemo-attacking/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0657-robot-return-to-origin/) | Easy |
+| [0682-baseball-game](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0682-baseball-game/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3498-reverse-degree-of-a-string/) | Easy |
