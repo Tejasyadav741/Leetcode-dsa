@@ -405,6 +405,7 @@ Daily leetcode journey
 | [0461-hamming-distance](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0461-hamming-distance/) | Easy |
 | [0476-number-complement](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0476-number-complement/) | Easy |
 | [0645-set-mismatch](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0645-set-mismatch/) | Easy |
+| [0693-binary-number-with-alternating-bits](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
