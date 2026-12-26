@@ -88,6 +88,7 @@ Daily leetcode journey
 | [3718-smallest-missing-multiple-of-k](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -129,6 +130,7 @@ Daily leetcode journey
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,6 +330,7 @@ Daily leetcode journey
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,6 +426,7 @@ Daily leetcode journey
 | [3360-stone-removal-game](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
