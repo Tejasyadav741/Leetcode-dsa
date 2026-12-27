@@ -193,6 +193,7 @@ Daily leetcode journey
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -300,6 +301,7 @@ Daily leetcode journey
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3870-count-commas-in-range](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -427,6 +429,7 @@ Daily leetcode journey
 | [3498-reverse-degree-of-a-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
