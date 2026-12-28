@@ -90,6 +90,7 @@ Daily leetcode journey
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -627,6 +628,7 @@ Daily leetcode journey
 | [0238-product-of-array-except-self](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2256-minimum-average-difference/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
