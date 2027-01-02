@@ -125,6 +125,7 @@ Daily leetcode journey
 | [0645-set-mismatch](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0645-set-mismatch/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -188,6 +189,7 @@ Daily leetcode journey
 | [1202-smallest-string-with-swaps](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tejasyadav741/Leetcode-dsa/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
